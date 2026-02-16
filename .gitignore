@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore dataset folder (rockyou.txt is here)
+data/
+
+# Ignore virtual environments (if you create later)
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
